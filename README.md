@@ -1,19 +1,22 @@
 # 👋 Hi! I'm Carlos Eduardo
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS);  
-💻 Apaixonado por tecnologia, suporte, redes, infra, cloud, backend e projetos que fazem a diferença;
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)  
+💻 Apaixonado por tecnologia, suporte, redes, infraestrutura, cloud, automação e DevSecOps  
 
-🚀 "Debugging life one commit at a time".
+🚀 *"Debugging life one commit at a time."*
 
-## 🏢 Minha profissão atual
+---
 
-Atualmente trabalhando para a **UPGRADE TI - Soluções em TI para Empresas** como Estagiário de **TI**.
+## 🏢 Atuação Profissional
+
+Atualmente atuando na **UPGRADE TI - Soluções em TI para Empresas** na área de **Suporte Técnico e Infraestrutura**, com foco em redes, Microsoft 365, servidores e automação de rotinas.
 
 ## 🏆 Certificações e Estudos
 
-* 🏅 **Microsoft Certified: Azure Fundamentals (AZ-900)** * 📚 *Estudando atualmente para:* **Microsoft SC-900** (Security, Compliance, and Identity) e **LPI Linux Essentials**
+- 🏅 **Microsoft Certified: Azure Fundamentals (AZ-900)**
+- 📚 *Estudando atualmente para:* **Microsoft SC-900** (Security, Compliance, and Identity) e **LPI Linux Essentials**
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
 ### ☁️ Cloud Computing & DevOps (Foco Principal)
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoft-azure&logoColor=white)
@@ -21,6 +24,7 @@ Atualmente trabalhando para a **UPGRADE TI - Soluções em TI para Empresas** co
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?logo=google-cloud&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/-Oracle%20Cloud-F80000?logo=oracle&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)
 
 ### 🖥️ S.O., Scripting & Automação
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
@@ -61,28 +65,27 @@ Atualmente trabalhando para a **UPGRADE TI - Soluções em TI para Empresas** co
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?logo=bootstrap&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
 
+---
 
 ## 📈 GitHub Stats
 
-![Carlos's GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=Krl0sEd&show_icons=true&theme=dracula&cache_seconds=86400)
-![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Krl0sEd&layout=compact&theme=dracula&cache_seconds=86400)
+![Carlos's GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=CarlosBucazio&show_icons=true&theme=dracula&cache_seconds=86400)
+![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=CarlosBucazio&layout=compact&theme=dracula&cache_seconds=86400)
 
 ## 🌱 Em constante aprendizado
 
 Atualmente focado em:
-- Aprimorar meus conhecimentos em bibliotecas externas e outros frameworks para otimização de código;
-- Melhorar meus conhecimentos em Node.Js, React/Next e Python para APIrest;
-- Boas práticas com Git e GitHub (versionamento).
-
+- Automação de rotinas de suporte e infraestrutura com **PowerShell**, **Python** e **APIs REST**;
+- Práticas de **DevOps / DevSecOps** (CI/CD, Docker, Azure e segurança em nuvem);
+- Boas práticas de versionamento com **Git e GitHub**.
 
 ## 📫 Onde me encontrar?
 
 **Carlos Eduardo de Oliveira Bucazio**
-- 💻 Estudante de **Análise e Desenvolvimento de Sistemas** | Foco em **DevOps e Infraestrutura**
+- 💻 Estudante de **Análise e Desenvolvimento de Sistemas** | Foco em **DevOps, DevSecOps e Infraestrutura**
 - 📧 **Email**: [cbucazio@gmail.com](mailto:cbucazio@gmail.com)
-- 🌐 **GitHub**: [Krl0sEd](https://github.com/Krl0sEd)
-- 🧑‍💼 **Linkedin**: [Carlos Eduardo de Oliveira Bucazio](https://www.linkedin.com/in/carlos-eduardo-de-oliveira-bucazio-516a7937a)
-
+- 🌐 **GitHub**: [CarlosBucazio](https://github.com/CarlosBucazio)
+- 🧑‍💼 **LinkedIn**: [Carlos Eduardo de Oliveira Bucazio](https://www.linkedin.com/in/carlos-eduardo-de-oliveira-bucazio-516a7937a)
 
 ---
 
