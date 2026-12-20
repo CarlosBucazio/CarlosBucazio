@@ -14,7 +14,8 @@ Atualmente atuando na **UPGRADE TI - Soluções em TI para Empresas** na área d
 ## 🏆 Certificações e Estudos
 
 - 🏅 **Microsoft Certified: Azure Fundamentals (AZ-900)**
-- 📚 *Estudando atualmente para:* **Microsoft SC-900** (Security, Compliance, and Identity) e **LPI Linux Essentials**
+- 🏅 **Microsoft Certified: Security Fundamentals (SC-900)**
+- 📚 *Estudando atualmente para:* **Microsoft AB-900** e **LPI Linux Essentials**
 
 ## 🛠️ Tecnologias e Ferramentas
 
